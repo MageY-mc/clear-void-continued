@@ -1,31 +1,31 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
-#issueTrackerURL = ""
 license = "MIT"
 
 [[mods]]
 modId = "clearvoid"
 version = "${version}"
-displayName = "Clear Void"
-authors = "yezhiyi9670"
+displayName = "Clear Void (Continued)"
+authors = "yezhiyi9670 (Original Author); Community Continuation Maintainer"
 description = '''
-Remove the black bottom part of the skybox. Intended for floating island worlds.
+Unofficial community continuation for Minecraft 26.3+ (Fabric & NeoForge).
+Shifts void sky/fog darkening down to void-damage height (minY - 64) for clean sky views at low altitudes.
 '''
-logoFile = "assets/clearvoid/icon.png"
+iconFile = "assets/clearvoid/icon.png"
+
+[[mixins]]
+config = "clearvoid.mixins.json"
 
 [[dependencies.clearvoid]]
 modId = "neoforge"
 type = "required"
-versionRange = "[21.1,)"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "CLIENT"
 
 [[dependencies.clearvoid]]
 modId = "minecraft"
 type = "required"
-versionRange = "[1.21.1,)"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "CLIENT"
-
-[[mixins]]
-config = "clearvoid.mixins.json"

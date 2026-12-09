@@ -1,12 +1,12 @@
 {
   "required": true,
-  "package": "yezhiyi9670.clearvoid.mixin",
-  "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
+  "package": "yezhiyi9670.clearvoid.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [],
   "client": [
-    "MixinClientWorldProperties"
-  ],
-  "mixins": [
+    "MixinClientLevelData",
+    "MixinFogRenderer"
   ],
   "injectors": {
     "defaultRequire": 1

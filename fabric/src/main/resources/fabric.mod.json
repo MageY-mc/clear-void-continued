@@ -2,36 +2,31 @@
   "schemaVersion": 1,
   "id": "clearvoid",
   "version": "${version}",
-  "name": "Clear Void",
-  "description": "Remove the black bottom part of the skybox. Intended for floating island worlds.",
+  "name": "Clear Void (Continued)",
+  "description": "Unofficial Minecraft 26.3+ continuation of Clear Void. Removes pitch-black void darkening at low Y levels until void-damage height.",
   "authors": [
-    "yezhiyi9670"
+    "yezhiyi9670",
+    "Community Continuation Maintainer"
   ],
   "contact": {
-    "homepage": "https://modrinth.com/mod/clear-void",
-    "sources": "https://github.com/yezhiyi9670/clear-void/"
+    "homepage": "https://modrinth.com/mod/clear-void-continued",
+    "sources": "https://github.com/MageY-mc/clear-void-continued",
+    "issues": "https://github.com/MageY-mc/clear-void-continued/issues"
   },
   "license": "MIT",
   "icon": "assets/clearvoid/icon.png",
   "environment": "client",
   "entrypoints": {
-    "main": [
-      "yezhiyi9670.clearvoid.fabric.ExampleModFabric"
-    ],
     "client": [
-      "yezhiyi9670.clearvoid.fabric.client.ExampleModFabricClient"
+      "yezhiyi9670.clearvoid.fabric.ClearVoidFabric"
     ]
   },
   "mixins": [
     "clearvoid.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.17.3",
-    "minecraft": ">=1.21.1",
-    "java": ">=21",
-    "fabric-api": "*"
-  },
-  "suggests": {
-    "another-mod": "*"
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.3",
+    "java": ">=25"
   }
 }
